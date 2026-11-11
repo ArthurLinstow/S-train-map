@@ -1,0 +1,36 @@
+# Build artifacts
+build/
+dist/
+out/
+*.o
+*.exe
+*.dll
+*.so
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Vim / Neovim
+*.swp
+*.swo
+*.swn
+*.un~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Environment variables / secrets
+.env
